@@ -16,6 +16,7 @@
 #include <map>
 #include <sstream>
 #include <array>
+#include <cstdint>
 
 void load_obj_file(std::string fileName, std::vector<float>& positions,
                    std::vector<float>& normals) {

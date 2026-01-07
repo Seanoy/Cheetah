@@ -11,19 +11,18 @@
 #include <stdlib.h>
 #include <string.h>
 #include <unistd.h>
+#include <sys/ioctl.h>
+#include <math.h>
+#include <pthread.h>
+#include <endian.h>
+#include <stdint.h>
 
-#define termios asmtermios
-
-#include <asm/termios.h>
-
+#define termios asm_termios
+#include <asm/termbits.h>
+#include <asm/ioctls.h>
 #undef termios
 
 #include <termios.h>
-#include <math.h>
-#include <pthread.h>
-#include <stropts.h>
-#include <endian.h>
-#include <stdint.h>
 
 #include "rt/rt_serial.h"
 

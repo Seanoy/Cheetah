@@ -24,7 +24,8 @@ template struct DesiredStateData<float>;
 template <typename T>
 void DesiredStateCommand<T>::convertToStateCommands() {
   data.zero();
-  Vec2<float> joystickLeft, joystickRight;
+  Vec2<float> joystickLeft = Vec2<float>::Zero();
+  Vec2<float> joystickRight = Vec2<float>::Zero();
 
   //T height_cmd(0.3);
 
